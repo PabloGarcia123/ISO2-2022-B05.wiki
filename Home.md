@@ -1,1 +1,1 @@
-1. Gestión de pacientes con enfermedades infectocontagiosas
+- Gestión de pacientes con enfermedades infectocontagiosas
