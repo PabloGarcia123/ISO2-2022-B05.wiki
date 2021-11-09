@@ -3,21 +3,30 @@
 
 # FASE INICIAL: Especificación de requisitos de usuario.
 ## PUD:
-Tras un largo debate, hemos acordado todos los del equipo los siguientes requisitos de Usuario:
+Tras un largo debate, el equipo ha acordado los siguientes Requisitos de Usuario:
 
-  - CDU1 Generación de campañas informativas
-  - CDU2 Actualizar Base de Datos
-  - CDU3 Llevar inventariado
-  - CDU4 Catalogación de campañas y sus características
+  - CDU1 Actualizar Base de Datos:  Es importante mantener no sólo la lista de enfermedades
+sino también los posibles síntomas que se pueden padecer, la temporalidad de las enfermedades,
+las posibles medicinas aprobadas por los Organismos Sanitarios a nivel regional y nacional, la posibilidad de
+confinamientos, y dado el caso, las posibles vacunas y campañas de vacunación a personas con distintos
+niveles de vulnerabilidad.
 
-  - CDU5 Registrar estado de salud de las personas
-  - CDU6 Avisar del estado de los enfermos en cuarentena
-
-  - CDU7 Acceder a la información de la ciudadanía
-  - CDU8 Lanzar campañas de vacunación
-  - CDU9 Registrar previsiones de aprovisionamiento
+  - CDU2 Crear campañas informativas: El objetivo es llevar un inventariado y catalogación de las campañas realizadas, así como su coste, temporalidad y su efectividad, de modo que se puedan realizar estudios sobre el impacto de las enfermedades infectocontagiosas en la población castellano-manchega y en el tejido empresarial y
+económico.
   
-  - CDU10 Realización de estadísticas
+  - CDU3 Registrar estado de salud de las personas: Una persona puede estar en uno de los siguientes estados: **Enferma** (si está actualmente o estuvo infectado con alguna de las enfermedades recogidas en la
+base de datos. Debe ser posible distinguir si no necesita confinamiento, o si necesita atención
+hospitalaria en distintos niveles), **Sano** (si no está infectado con ninguno de los patógenos identificados en la base de datos), **Sano pero en cuarentena** (si está sano, pero ha estado en contacto con alguno de los enfermos por alguna de las enfermedades infectocontagiosas.) y por ultimo, **Enfermo en cuarentena** si estando infectado por alguna de las enfermedades recogidas en las bases
+de datos, necesita cuarentena y cuánto tiempo. 
+ 
+
+  - CDU4 Avisar del estado de los enfermos en cuarentena: En caso de que una persona esté enferma, o esté en cuarentena por contacto con un sospechoso de enfermedad, es necesario registrar tanto su estado como la red de contactos que ha tenido para poder
+alertar a sus allegados convenientemente. 
+  - CDU5 Acceder a la información de la ciudadanía
+  - CDU6 Lanzar campañas de vacunación
+  - CDU7 Registrar previsiones de aprovisionamiento
+  
+  - CDU8 Realización de estadísticas
 
 
 
