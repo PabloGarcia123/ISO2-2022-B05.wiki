@@ -31,6 +31,16 @@ de datos, necesita cuarentena y cuánto tiempo.
   - CDU8 Realización de estadísticas: Número de enfermedades y número de personas en cada uno de los estados indicados anteriormente, Número de enfermedades catalogadas, Número de campañas informativas realizadas por cada una de las enfermedades catalogadas, Evolución de las enfermedades a lo largo del tiempo, Estadísticas de vacunación por cada una de las enfermedades, Relación entre personas vacunadas y personas infectadas en un periodo de tiempo, Previsión de olas de contagio por cada una de las enfermedades por intervalos de tiempo
 teniendo en cuenta la evolución de las enfermedades.
 
+### Planificación:
+
+Nuestro sueldo mensual es de 9.000€/mes por persona, y nuestra jornada laboral es de 8 horas al dia de lunes a viernes. En total da un resultado de 
+
+Coste total del proyecto:
+
+Horas empleadas en el proyecto:
+
+Fecha de finalización:
+
 
 
   
