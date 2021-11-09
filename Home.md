@@ -38,7 +38,9 @@ Nuestro sueldo mensual es de 9.000€/mes por persona, y nuestra jornada laboral
 Coste total del proyecto:
 
 Horas empleadas en el proyecto:
+
 Fecha de inicio del proyecto: 10-09-2021
+
 Fecha de finalización: 15-12-2021
 
 
