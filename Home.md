@@ -20,14 +20,16 @@ hospitalaria en distintos niveles), **Sano** (si no está infectado con ninguno 
 de datos, necesita cuarentena y cuánto tiempo. 
  
 
-  - CDU4 Avisar del estado de los enfermos en cuarentena: En caso de que una persona esté enferma, o esté en cuarentena por contacto con un sospechoso de enfermedad, es necesario registrar tanto su estado como la red de contactos que ha tenido para poder
-alertar a sus allegados convenientemente. 
-  - CDU5 Acceder a la información de la ciudadanía
-  - CDU6 Lanzar campañas de vacunación
-  - CDU7 Registrar previsiones de aprovisionamiento
-  
-  - CDU8 Realización de estadísticas
+  - CDU4 Avisar del estado de los enfermos en cuarentena: En caso de que una persona esté enferma, o esté en cuarentena por contacto con un sospechoso de enfermedad, es necesario registrar tanto su estado como la red de contactos que ha tenido para poder alertar a sus allegados convenientemente. 
 
+  - CDU5 Acceder a la información de la ciudadanía. Con el objetivo de informar a los pacientes con un nivel de vulnerabilidad alto.
+
+  - CDU6 Lanzar campañas de vacunación
+
+  - CDU7 Registrar previsiones de aprovisionamiento: Este plan de vacunación debe cubrir las pautas de vacunación recomendadas, incluyendo la aplicación de las diferentes dosis de acuerdo con las pautas establecidas por la organización mundial de la salud.
+  
+  - CDU8 Realización de estadísticas: Número de enfermedades y número de personas en cada uno de los estados indicados anteriormente, Número de enfermedades catalogadas, Número de campañas informativas realizadas por cada una de las enfermedades catalogadas, Evolución de las enfermedades a lo largo del tiempo, Estadísticas de vacunación por cada una de las enfermedades, Relación entre personas vacunadas y personas infectadas en un periodo de tiempo, Previsión de olas de contagio por cada una de las enfermedades por intervalos de tiempo
+teniendo en cuenta la evolución de las enfermedades.
 
 
 
