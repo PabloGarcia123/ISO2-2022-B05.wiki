@@ -33,13 +33,13 @@ teniendo en cuenta la evolución de las enfermedades.
 
 ### Planificación:
 
-Nuestro sueldo es de 400€/jornada por persona, y nuestra jornada laboral es de 8 horas al dia de lunes a viernes. En total da un resultado de 
+Nuestro sueldo es de 400€/jornada por persona, y nuestra jornada laboral es de 2 horas al día durante dos días a la semana (Martes y Sábado). En total da un resultado de 
 
 Coste total del proyecto:
 
 Horas empleadas en el proyecto:
 
-Fecha de inicio del proyecto: 10-09-2021
+Fecha de inicio del proyecto: 06-11-2021
 
 Fecha de finalización: 15-12-2021
 
