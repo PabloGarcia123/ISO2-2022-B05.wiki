@@ -33,7 +33,7 @@ teniendo en cuenta la evolución de las enfermedades.
 
 ### Planificación:
 
-Nuestro sueldo mensual es de 9.000€/mes por persona, y nuestra jornada laboral es de 8 horas al dia de lunes a viernes. En total da un resultado de 
+Nuestro sueldo es de 400€/jornada por persona, y nuestra jornada laboral es de 8 horas al dia de lunes a viernes. En total da un resultado de 
 
 Coste total del proyecto:
 
