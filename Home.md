@@ -33,7 +33,7 @@ teniendo en cuenta la evolución de las enfermedades.
 
 ### Planificación:
 
-Nuestro sueldo es de 400€/jornada por persona, y nuestra jornada laboral es de 2 horas al día durante dos días a la semana (Martes y Sábado). En total da un resultado de 
+Nuestro sueldo es de 400€/jornada por persona, y nuestra jornada laboral es de 2 horas al día durante tres días a la semana (Martes, Miércoles y Sábado). En total da un resultado de 
 
 Coste total del proyecto:
 
