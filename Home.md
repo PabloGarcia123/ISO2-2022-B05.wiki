@@ -33,15 +33,15 @@ teniendo en cuenta la evolución de las enfermedades.
 
 ### Planificación:
 
-Nuestro sueldo es de 60€/jornada por persona, y nuestra jornada laboral es de 2 horas al día durante tres días a la semana (Martes, Miércoles y Sábado). En total da un resultado de 
+Nuestro sueldo es de 100€/jornada por persona, y nuestra jornada laboral es de 4 horas al día durante 4 días a la semana (Martes, Miércoles, Viernes y Sábado). En total da un resultado de 312 horas y 7800€ de presupuesto, ampliable a 9000€ en caso de algún fallo de planificación.
 
-Coste total del proyecto:
+Coste total del proyecto: 7800
 
-Horas empleadas en el proyecto:
+Horas empleadas en el proyecto: 312
 
-Fecha de inicio del proyecto: 06-11-2021
+Fecha de inicio del proyecto: 
 
-Fecha de finalización: 15-12-2021
+Fecha de finalización: 
 
 
 
