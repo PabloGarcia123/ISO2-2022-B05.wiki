@@ -33,13 +33,13 @@ teniendo en cuenta la evolución de las enfermedades.
 
 ### Planificación:
 
-Nuestro sueldo es de 30€/hora por persona, y nuestra jornada laboral es de 4 horas al día durante 4 días a la semana (Martes, Miércoles, Viernes y Sábado). En total da un resultado de 312 horas y 7800€ de presupuesto, ampliable a 9000€ en caso de algún fallo de planificación.
+Nuestro sueldo es de 30€/hora por persona, y nuestra jornada laboral es de 4 horas al día durante 4 días a la semana (Martes, Miércoles, Viernes y Sábado). En total da un resultado de 313 horas y 11890€ de presupuesto, ampliable a 13000€ en caso de algún fallo de planificación.
 
-Coste total del proyecto: 7800
+Coste total del proyecto: 11890€
 
-Horas empleadas en el proyecto: 312
+Horas empleadas en el proyecto: 313
 
-Fecha de inicio del proyecto: 
+Fecha de inicio del proyecto: Sábado, 20 de noviembre de 2021
 
 Fecha de finalización: 
 
