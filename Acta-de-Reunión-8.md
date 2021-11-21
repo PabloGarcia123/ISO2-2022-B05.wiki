@@ -16,7 +16,7 @@ No ha habido ningún problema que reportar antes de la reunión.
 
 1. Hemos dado un repaso general al trabajo teórico y luego lo hemos entregado.
 2. Hemos dado unos retoques a la agenda y la hemos terminado. Respecto a ella, las horas de esfuerzo que hemos asignado a la implementación y las pruebas son las que creemos que, si fuéramos a realizarlas de verdad, nos costaría. Como no las vamos a realizar vamos a ir adelantando la agenda según vayamos completándola.
-3. Nos hemos dividido en los grupos indicados en la planificación y nos hemos puesto a trabajar en nuestras respectivas iteraciones. Hemos decidido que solo haremos commits al terminar una iteración y que, antes de hacerlos, nos reuniremos para revisarlos y asegurarnos de que están bien. Debido a esto ya solo haremos reuniones cuando acabemos una iteración.
+3. Nos hemos dividido en los grupos indicados en la planificación y nos hemos puesto a trabajar en nuestras respectivas iteraciones. Hemos decidido que solo haremos commits al terminar una iteración y que, antes de hacerlos, nos reuniremos para revisarlos y asegurarnos de que están bien. Debido a esto ya solo haremos reuniones cuando acabemos una iteración, pero iremos reportando el progreso de las mismas en los comentarios de sus issues.
 
 ## Tareas a realizar
 
