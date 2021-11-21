@@ -1,4 +1,4 @@
- Gestión de pacientes con enfermedades infectocontagiosas
+## Gestión de pacientes con enfermedades infectocontagiosas
 
 Enunciado : [Gestión de pacientes con enfermedades infectocontagiosas](https://campusvirtual.uclm.es/mod/resource/view.php?id=458573)
 
