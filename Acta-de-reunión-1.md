@@ -8,7 +8,7 @@ Ejercicios 1 y 2 de las transparencias de laboratorio
 ## Problemas previos a la reunión
 No ha habido ningún problema que reportar antes de la reunión.
 
-Resumen de la sesión: 
+## Resumen de la sesión: 
 1. Presentación de los miembros del grupo.
 2. Debate acerca del código de la biblioteca.
 3. Escogemos GitHub como plataforma para compartir código.
