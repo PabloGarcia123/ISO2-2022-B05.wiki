@@ -4,7 +4,7 @@ Asistentes: ErnestoDemostenes.Molina@alu.uclm.es, Mario.Puebla1@alu.uclm.es, Noe
 
 ## Orden del día
 
-* Completar y terminar planificación
+Completar y terminar planificación
 
 ## Problemas previos a la reunión
 
