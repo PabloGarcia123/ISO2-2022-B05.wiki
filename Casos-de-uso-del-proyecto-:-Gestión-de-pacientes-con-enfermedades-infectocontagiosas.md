@@ -1,1 +1,1 @@
-![Diagrama](https://drive.google.com/file/d/1GN6-pgMDhZd3XTX4xVDjYQrmZiueEFb6/view?usp=sharing)
+![Diagrama](https://github.com/MarioPuebla1/SSOO-Lab/blob/main/Diagrama%20CDU.jpg)
