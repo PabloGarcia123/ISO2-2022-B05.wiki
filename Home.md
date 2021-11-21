@@ -32,7 +32,7 @@ de datos, necesita cuarentena y cuánto tiempo.
   - CDU8 Realización de estadísticas: Número de enfermedades y número de personas en cada uno de los estados indicados anteriormente, Número de enfermedades catalogadas, Número de campañas informativas realizadas por cada una de las enfermedades catalogadas, Evolución de las enfermedades a lo largo del tiempo, Estadísticas de vacunación por cada una de las enfermedades, Relación entre personas vacunadas y personas infectadas en un periodo de tiempo, Previsión de olas de contagio por cada una de las enfermedades por intervalos de tiempo
 teniendo en cuenta la evolución de las enfermedades.
 
-Más sobre los casos de uso -> [Gestión de pacientes con enfermedades infectocontagiosas](https://github.com/PabloGarcia123/ISO2-2022-B05/wiki/Casos-de-uso-del-proyecto-:-Gesti%C3%B3n-de-pacientes-con-enfermedades-infectocontagiosas)
+Más sobre los casos de uso -> [Diagrama CDU, Priorización e Iteraciones](https://github.com/PabloGarcia123/ISO2-2022-B05/wiki/Casos-de-uso-del-proyecto-:-Gesti%C3%B3n-de-pacientes-con-enfermedades-infectocontagiosas)
 
 ### Planificación:
 
