@@ -8,7 +8,7 @@ Revisar y ajustar la planificación
 
 ## Problemas previos a la reunión
 
-Por razones ajenas al grupo, Noel no ha podido asistir a la reunión, pero su falta está justificada.
+Por razones ajenas al grupo, Noel.Fernandez@alu.uclm.es no ha podido asistir a la reunión, pero su falta está justificada.
 
 ## Resumen de la reunión
 
