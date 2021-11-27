@@ -70,6 +70,38 @@ de configuración software que deben ser llevadas a cabo durante el proceso de d
 proyecto. Se definen tanto los productos que se pondrán bajo control de configuración como 
 los procedimientos que deben ser seguidos por los integrantes del equipo de trabajo.
 
-  
+### Autoridad de gestión de configuración  
+Pablo Garcia es el encargado de que las actividades de la gestión de la configuración 
+sean planificadas y ejecutadas, también es administrador del repositorio Github donde 
+haremos el branching.
 
+### Línea base
+La línea base de nuestro proyecto queda definida al obtener el producto mínimo viable.
 
+### Mantenimiento de la línea base
+Registrar y mantener todas las versiones.
+
+### Semantic Versioning
+Se va a adoptar un formato de estándar, major.minor.patch:
+* Para cada clase hemos visualizado los errores que tendremos que solucionar en el 
+patch, y en el minor las funcionalidades que tendrá cada clase, los cambios y 
+adiciones que no rompen la compatibilidad de las dependencias.
+* Los cambios y adiciones que rompen la compatibilidad incrementan el major, es decir 
+los grandes cambios y mejoras en el software.
+
+### Proceso de gestión de cambios
+En este proceso aseguramos que la evolución del sistema sea un proceso gestionado en el 
+que se da prioridad a los cambios más urgentes y rentables, siendo el CCB quien tiene que 
+analizar los costes y beneficios de los cambios propuestos, evaluando el riesgo de no realizar 
+los cambios o de realizarlos y propagarlos; y aprobando aquellos que sean viables y 
+beneficiosos.
+
+### Gestión de las versiones
+Hacemos un seguimiento de las diferentes versiones de los componentes de software o 
+elementos de configuración, y los sistemas donde se usan dichos componentes.
+
+### Proceso de almacenamiento de incrementos y de versionado
+Utilizaremos Git, donde tendremos acceso todos los miembros del equipo, además de Ismael Caballero así de esta forma podremos tener el proyecto y sus versiones almacenado todo en un repositorio, teniendo la facilidad de poder modificar una parte en particular un miembro del equipo, el resto tener la 
+última versión actualizada en dicho repositorio, y así evitar problemas con las modificaciones. 
+Esta forma de incremento y versionado la administramos en el repositorio mediante ramas 
+(Branching).
