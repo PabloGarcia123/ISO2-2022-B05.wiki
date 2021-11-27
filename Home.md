@@ -147,19 +147,19 @@ Producto mínimo viable (30/11)
 - Clase RegistrarPrevisiones → 0.3.4 (21/12)
 - Clase RealizacionEstadisticas → 0.3.2 (21/12)
 
-Producto mínimo viable (30/11): El producto mínimo viable será una versión del producto 
+**Producto mínimo viable** (30/11): El producto mínimo viable será una versión del producto 
 con las características mínimas pero suficientes que permite determinar si se satisfacen los 
 requisitos más importante de los clientes, por eso, consistirá en la línea base de la 
 arquitectura, y, por lo tanto, su fecha será después de terminar la fase de elaboración.
 
-Release alpha → 0.1 (14/12): Es la primera versión completa del programa, la cual es enviada 
+**Release alpha** → 0.1 (14/12): Es la primera versión completa del programa, la cual es enviada 
 a los verificadores para probarla. El producto aún es inestable, por lo que no está disponible 
 para los clientes.
 
-Release beta → 0.2 (21/12): Es la primera versión completa del programa, que es posible que 
+**Release beta** → 0.2 (21/12): Es la primera versión completa del programa, que es posible que 
 sea inestable pero útil para que sea considerada como una versión preliminar. Todas las 
 características del código están completas y los errores encontrados durante el lanzamiento 
 Alfa han sido corregidos.
 
-Release final (primera build del proyecto) → 1.0 (07/01): Ya el producto preparado para 
+**Release final** (primera build del proyecto) → 1.0 (07/01): Ya el producto preparado para 
 publicarse como versión definitiva y comercializable.
