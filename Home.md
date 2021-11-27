@@ -63,7 +63,12 @@ Fecha de inicio del proyecto: Sábado, 20 de noviembre de 2021
 
 Fecha de finalización: 
 
-
+## Gestión de la configuración
+###Plan de gestión de la configuración
+Nuestro plan de la gestión de la configuración consiste en describir las actividades de gestión 
+de configuración software que deben ser llevadas a cabo durante el proceso de desarrollo del 
+proyecto. Se definen tanto los productos que se pondrán bajo control de configuración como 
+los procedimientos que deben ser seguidos por los integrantes del equipo de trabajo.
 
   
 
