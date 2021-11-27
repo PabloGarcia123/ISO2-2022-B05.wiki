@@ -23,4 +23,11 @@ _inserte explicación_
 _inserte explicación_
 
 ## Iteraciones
-Cada uno de los CDU equivale a una iteración, más una iteración cero de inicio y una iteración final de transición.
+Cada uno de los CDU equivale a una iteración, más una iteración cero de inicio y una iteración final de transición:
+* Iteración 1 --> CDU1
+* Iteración 2 --> CDU3
+* Iteración 3 --> CDU4
+* Iteración 4 --> CDU5
+* Iteración 5 --> CDU7
+* Iteración 6 --> CDU2
+* Iteración 7 --> CDU8
