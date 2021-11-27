@@ -1,9 +1,9 @@
-## Gestión de pacientes con enfermedades infectocontagiosas
+# Gestión de pacientes con enfermedades infectocontagiosas
 
 Enunciado : [Gestión de pacientes con enfermedades infectocontagiosas](https://campusvirtual.uclm.es/mod/resource/view.php?id=458573)
 
-# FASE INICIAL: Especificación de requisitos de usuario.
 ## PUD:
+### Especificación de requisitos y CDU
 Tras un largo debate, el equipo ha acordado los siguientes Requisitos de Usuario:
 
   - **CDU1** (Actualizar Base de Datos):  Es importante mantener no sólo la lista de enfermedades sino también los posibles síntomas que se pueden padecer, la temporalidad de las enfermedades, las posibles medicinas aprobadas por los Organismos Sanitarios a nivel regional y nacional, la posibilidad de confinamientos, y dado el caso, las posibles vacunas y campañas de vacunación a personas con distintos niveles de vulnerabilidad.
@@ -41,21 +41,23 @@ _Nota: El CDU 6 que aparece aquí ha sido eliminado en cambios que se hicieron a
 
 ![Tabla de esfuerzos inicial](https://user-images.githubusercontent.com/91192166/143679723-bcc35f84-e12d-49b7-9fed-d20b22715301.png)
 
-**Planificación Principal:**
-
 A continuación se muestra la tabla para la planificación, cuya característica es que las iteraciones se pueden ir llevando a cabo en paralelo (como hemos indicado en los supuestos). Hemos decidido que se puedan llevar a cabo en paralelo porque la fecha de finalización es más temprana que haciendo de manera secuencial, resultado el coste el mismo.
 
 _Nota: En la fase de Inicio incluimos la instalación de Maven y Git en Eclipse_
 
 ![Planificación principal inicial](https://user-images.githubusercontent.com/91192166/143680023-16aef972-1062-42cb-b54e-c804a08d66c6.png)
 
+![Reparto 1](https://user-images.githubusercontent.com/91192166/143681992-9bd5b441-9908-4b9a-a1c2-d7aa2d91dac7.png)
+
 Comentar unos detalles adicionales como que solo realizaremos commits al acabar una iteración y que el progreso de las iteraciones irá quedando reflejado en sus respectivos issues.
 
-Nuestro sueldo es de 30€/hora por persona, y nuestra jornada laboral es de 4 horas al día durante 4 días a la semana (Martes, Miércoles, Viernes y Sábado). En total da un resultado de 313 horas y 11890€ de presupuesto, ampliable a 13000€ en caso de algún fallo de planificación.
+Nuestro sueldo es de 30€/hora por persona, y nuestra jornada laboral es de 4 horas al día durante 4 días a la semana (Martes, Miércoles, Viernes y Sábado). En total da un resultado de 313 horas y 12390€ de presupuesto, ampliable a 14000€ en caso de algún fallo de planificación.
 
-Coste total del proyecto: 11890€
+_Nota: Los costes las fases de inicio y transición no están hecho en base a lo que cobramos, sino que hemos cogido los costes fijos especificados en el enunciado_
 
-Horas empleadas en el proyecto: 313
+Coste total del proyecto: 12390€
+
+Horas empleadas en el proyecto: 361
 
 Fecha de inicio del proyecto: Sábado, 20 de noviembre de 2021
 
