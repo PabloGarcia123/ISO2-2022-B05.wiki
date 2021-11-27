@@ -25,7 +25,7 @@ Más sobre los casos de uso -> [Diagrama CDU, Priorización e Iteraciones](https
 
 ### Planificación:
 
-_Nótese que la planificación que aparece aquí es la planificación inicial. Los cambios realizados a posteriori quedarán reflejados en sus propias entradas en la wiki_
+_Nótese que la planificación que aparece aquí es la planificación inicial. Los cambios realizados a posteriori quedarán reflejados [aquí](https://github.com/PabloGarcia123/ISO2-2022-B05/wiki/Cambios-en-la-planificaci%C3%B3n)_
 
 Para la realización de este proyecto hemos decidido utilizar el sistema monolítico con conexión a una base de datos, y nuestra línea base de la arquitectura la constituyen los CDU 1 y 3. Esto viene explicado en la priorización de los CDU.
 
