@@ -1,4 +1,4 @@
-# ACTA REUNIÓN 7 (16/11/2021)
+# ACTA REUNIÓN (16/11/2021)
 
 Asistentes: ErnestoDemostenes.Molina@alu.uclm.es, Mario.Puebla1@alu.uclm.es, Noel.Fernandez@alu.uclm.es
 
