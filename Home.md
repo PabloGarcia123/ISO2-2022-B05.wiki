@@ -50,13 +50,11 @@ Supuestos:
 
 ![Tabla de esfuerzos inicial](https://user-images.githubusercontent.com/91192166/143679723-bcc35f84-e12d-49b7-9fed-d20b22715301.png)
 
-Planificación Principal:
+**Planificación Principal:**
 
 A continuación se muestra la tabla para la planificación, cuya característica es que las iteraciones se pueden ir llevando a cabo en paralelo (como hemos indicado en los supuestos). Hemos decidido que se puedan llevar a cabo en paralelo porque la fecha de finalización es más temprana que haciendo de manera secuencial, resultado el coste el mismo.
 
-Nota: En la fase de Inicio incluimos la instalación de Maven y Git en Eclipse.
-
-Planificación principal:
+_Nota: En la fase de Inicio incluimos la instalación de Maven y Git en Eclipse_
 
 ![Planificación principal inicial](https://user-images.githubusercontent.com/91192166/143680023-16aef972-1062-42cb-b54e-c804a08d66c6.png)
 
