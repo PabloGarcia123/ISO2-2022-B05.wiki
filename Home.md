@@ -36,9 +36,7 @@ Más sobre los casos de uso -> [Diagrama CDU, Priorización e Iteraciones](https
 
 ### Planificación:
 
-Para la realización de este proyecto hemos decidido utilizar el sistema monolítico con conexión a una base de datos.
-
-Hemos decidido dar prioridad mayor a los casos de uso 1 y 3 debido a que es lo más importante actualizar la base de datos para registrar los síntomas del paciente, recetas… Además de su estado de salud (enferma, sano, en cuarentena…).
+Para la realización de este proyecto hemos decidido utilizar el sistema monolítico con conexión a una base de datos, y nuestra línea base de la arquitectura la constituyen los CDU 1 y 3. Esto viene explicado en la priorización de los CDU.
 
 Supuestos:
 * Nuestras jornadas serían de 4 horas, y cada semana tiene 4 días, dando lugar a 16 horas semanales.
