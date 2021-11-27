@@ -36,6 +36,30 @@ Más sobre los casos de uso -> [Diagrama CDU, Priorización e Iteraciones](https
 
 ### Planificación:
 
+Para la realización de este proyecto hemos decidido utilizar el sistema monolítico con conexión a una base de datos.
+
+Hemos decidido dar prioridad mayor a los casos de uso 1 y 3 debido a que es lo más importante actualizar la base de datos para registrar los síntomas del paciente, recetas… Además de su estado de salud (enferma, sano, en cuarentena…).
+
+Supuestos:
+* Nuestras jornadas serían de 4 horas, y cada semana tiene 4 días, dando lugar a 16 horas semanales.
+* Todos pueden realizar cualquier disciplina.
+* Rendimiento y disponibilidad del 100%.
+* Vamos a realizar un CDU por iteración.
+* No se consideran festivos.
+* Todas las tareas se pueden realizar en paralelo entre varias personas, y además varias tareas se pueden solapar en el tiempo.
+
+![Tabla de esfuerzos inicial](https://user-images.githubusercontent.com/91192166/143679723-bcc35f84-e12d-49b7-9fed-d20b22715301.png)
+
+Planificación Principal:
+
+A continuación se muestra la tabla para la planificación, cuya característica es que las iteraciones se pueden ir llevando a cabo en paralelo (como hemos indicado en los supuestos). Hemos decidido que se puedan llevar a cabo en paralelo porque la fecha de finalización es más temprana que haciendo de manera secuencial, resultado el coste el mismo.
+
+Nota: En la fase de Inicio incluimos la instalación de Maven y Git en Eclipse.
+
+Planificación principal:
+
+![Planificación principal inicial](https://user-images.githubusercontent.com/91192166/143680023-16aef972-1062-42cb-b54e-c804a08d66c6.png)
+
 Nuestro sueldo es de 30€/hora por persona, y nuestra jornada laboral es de 4 horas al día durante 4 días a la semana (Martes, Miércoles, Viernes y Sábado). En total da un resultado de 313 horas y 11890€ de presupuesto, ampliable a 13000€ en caso de algún fallo de planificación.
 
 Coste total del proyecto: 11890€
