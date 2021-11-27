@@ -60,6 +60,8 @@ Planificación principal:
 
 ![Planificación principal inicial](https://user-images.githubusercontent.com/91192166/143680023-16aef972-1062-42cb-b54e-c804a08d66c6.png)
 
+Comentar unos detalles adicionales como que solo realizaremos commits al acabar una iteración y que el progreso de las iteraciones irá quedando reflejado en sus respectivos issues.
+
 Nuestro sueldo es de 30€/hora por persona, y nuestra jornada laboral es de 4 horas al día durante 4 días a la semana (Martes, Miércoles, Viernes y Sábado). En total da un resultado de 313 horas y 11890€ de presupuesto, ampliable a 13000€ en caso de algún fallo de planificación.
 
 Coste total del proyecto: 11890€
