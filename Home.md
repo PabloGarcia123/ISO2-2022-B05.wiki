@@ -101,7 +101,34 @@ Hacemos un seguimiento de las diferentes versiones de los componentes de softwar
 elementos de configuración, y los sistemas donde se usan dichos componentes.
 
 ### Proceso de almacenamiento de incrementos y de versionado
-Utilizaremos Git, donde tendremos acceso todos los miembros del equipo, además de Ismael Caballero así de esta forma podremos tener el proyecto y sus versiones almacenado todo en un repositorio, teniendo la facilidad de poder modificar una parte en particular un miembro del equipo, el resto tener la 
-última versión actualizada en dicho repositorio, y así evitar problemas con las modificaciones. 
+Utilizaremos Git, donde tendremos acceso todos los miembros del equipo, además de Ismael Caballero (profesor de la asignatura), de esta forma podremos tener el proyecto y sus versiones almacenado todo en un repositorio, teniendo la facilidad de poder modificar una parte en particular un miembro del equipo, el resto tener la última versión actualizada en dicho repositorio, y así evitar problemas con las modificaciones. 
 Esta forma de incremento y versionado la administramos en el repositorio mediante ramas 
 (Branching).
+
+### Branching
+Como hemos comentado anteriormente, el objetivo que tratamos de alcanzar con el branching 
+es evitar que nuestro trabajo entre en conflicto por colisiones. De esta manera podemos 
+independizar las líneas de trabajo y luego fusionarlas. Nosotros hemos organizado el 
+branching de la siguiente manera:
+● Rama master: en ella siempre se encontrará el código listo para desplegar en el 
+entorno de producción.
+● 7 ramas feature (1 para cada iteración): Las nuevas características funcionales la 
+vamos a desarrollar en ramas paralelas. Cuando completamos el desarrollo de la 
+nueva característica se mezcla con la rama principal “develop” para liberarla en la 
+siguiente nueva versión. Crearemos 5 ramas, 1 por cada iteración que tenemos en 
+nuestro proyecto.
+● Rama develop: en ella corregiremos los errores detectados en producción que no son 
+urgentes. Estos defectos se liberan en la siguiente versión.
+● Rama release: Se realizan pruebas sobre la versión en preproducción y se corrigen 
+los defectos detectados. Estos defectos ya corregidos se mezclan en la rama de 
+desarrollo.
+● Rama hotfix: en esta rama solucionaremos los defectos más graves encontrados en 
+la producción.
+
+### Proceso de construcción del sistema 
+Necesitamos crear un sistema ejecutable y completo, al compilar y vincular los 
+componentes del sistema, librerías externas, archivos de configuración, etcétera. Vamos a 
+utilizar la herramienta MAVEN para importar el proyecto, y así crear un sistema ejecutable. 
+Anteriormente ya contamos que vamos a utilizar git para el sistema de gestión de versiones 
+y también utilizaremos la herramienta Visual Paradigm, para los diagramas más 
+importantes
