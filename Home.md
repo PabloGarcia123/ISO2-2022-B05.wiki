@@ -6,35 +6,26 @@ Enunciado : [Gestión de pacientes con enfermedades infectocontagiosas](https://
 ## PUD:
 Tras un largo debate, el equipo ha acordado los siguientes Requisitos de Usuario:
 
-  - **CDU1** (Actualizar Base de Datos):  Es importante mantener no sólo la lista de enfermedades
-sino también los posibles síntomas que se pueden padecer, la temporalidad de las enfermedades,
-las posibles medicinas aprobadas por los Organismos Sanitarios a nivel regional y nacional, la posibilidad de
-confinamientos, y dado el caso, las posibles vacunas y campañas de vacunación a personas con distintos
-niveles de vulnerabilidad.
+  - **CDU1** (Actualizar Base de Datos):  Es importante mantener no sólo la lista de enfermedades sino también los posibles síntomas que se pueden padecer, la temporalidad de las enfermedades, las posibles medicinas aprobadas por los Organismos Sanitarios a nivel regional y nacional, la posibilidad de confinamientos, y dado el caso, las posibles vacunas y campañas de vacunación a personas con distintos niveles de vulnerabilidad.
 
-  - **CDU2** (Crear campañas informativas): El objetivo es llevar un inventariado y catalogación de las campañas realizadas, así como su coste, temporalidad y su efectividad, de modo que se puedan realizar estudios sobre el impacto de las enfermedades infectocontagiosas en la población castellano-manchega y en el tejido empresarial y
-económico.
+  - **CDU2** (Crear campañas informativas): El objetivo es llevar un inventariado y catalogación de las campañas realizadas, así como su coste, temporalidad y su efectividad, de modo que se puedan realizar estudios sobre el impacto de las enfermedades infectocontagiosas en la población castellano-manchega y en el tejido empresarial y económico.
   
-  - **CDU3** (Registrar estado de salud de las personas): Una persona puede estar en uno de los siguientes estados: **Enferma** (si está actualmente o estuvo infectado con alguna de las enfermedades recogidas en la
-base de datos. Debe ser posible distinguir si no necesita confinamiento, o si necesita atención
-hospitalaria en distintos niveles), **Sano** (si no está infectado con ninguno de los patógenos identificados en la base de datos), **Sano pero en cuarentena** (si está sano, pero ha estado en contacto con alguno de los enfermos por alguna de las enfermedades infectocontagiosas.) y por ultimo, **Enfermo en cuarentena** si estando infectado por alguna de las enfermedades recogidas en las bases
-de datos, necesita cuarentena y cuánto tiempo. 
+  - **CDU3** (Registrar estado de salud de las personas): Una persona puede estar en uno de los siguientes estados: **Enferma** (si está actualmente o estuvo infectado con alguna de las enfermedades recogidas en la base de datos. Debe ser posible distinguir si no necesita confinamiento, o si necesita atención hospitalaria en distintos niveles), **Sano** (si no está infectado con ninguno de los patógenos identificados en la base de datos), **Sano pero en cuarentena** (si está sano, pero ha estado en contacto con alguno de los enfermos por alguna de las enfermedades infectocontagiosas.) y por ultimo, **Enfermo en cuarentena** si estando infectado por alguna de las enfermedades recogidas en las bases de datos, necesita cuarentena y cuánto tiempo. 
  
-
   - **CDU4** (Avisar del estado de los enfermos en cuarentena): En caso de que una persona esté enferma, o esté en cuarentena por contacto con un sospechoso de enfermedad, es necesario registrar tanto su estado como la red de contactos que ha tenido para poder alertar a sus allegados convenientemente. 
 
   - **CDU5** (Acceder a la información de la ciudadanía): Con el objetivo de informar a los pacientes con un nivel de vulnerabilidad alto.
 
-  - **CDU6** (Lanzar campañas de vacunación) --> _Eliminado_
-
-  - **CDU7** (Registrar previsiones de aprovisionamiento): Este plan de vacunación debe cubrir las pautas de vacunación recomendadas, incluyendo la aplicación de las diferentes dosis de acuerdo con las pautas establecidas por la organización mundial de la salud.
+  - **CDU6** (Registrar previsiones de aprovisionamiento): Este plan de vacunación debe cubrir las pautas de vacunación recomendadas, incluyendo la aplicación de las diferentes dosis de acuerdo con las pautas establecidas por la organización mundial de la salud.
   
-  - **CDU8** (Realización de estadísticas): Número de enfermedades y número de personas en cada uno de los estados indicados anteriormente, Número de enfermedades catalogadas, Número de campañas informativas realizadas por cada una de las enfermedades catalogadas, Evolución de las enfermedades a lo largo del tiempo, Estadísticas de vacunación por cada una de las enfermedades, Relación entre personas vacunadas y personas infectadas en un periodo de tiempo, Previsión de olas de contagio por cada una de las enfermedades por intervalos de tiempo
+  - **CDU7** (Realización de estadísticas): Número de enfermedades y número de personas en cada uno de los estados indicados anteriormente, Número de enfermedades catalogadas, Número de campañas informativas realizadas por cada una de las enfermedades catalogadas, Evolución de las enfermedades a lo largo del tiempo, Estadísticas de vacunación por cada una de las enfermedades, Relación entre personas vacunadas y personas infectadas en un periodo de tiempo, Previsión de olas de contagio por cada una de las enfermedades por intervalos de tiempo
 teniendo en cuenta la evolución de las enfermedades.
 
 Más sobre los casos de uso -> [Diagrama CDU, Priorización e Iteraciones](https://github.com/PabloGarcia123/ISO2-2022-B05/wiki/Casos-de-uso-del-proyecto-:-Gesti%C3%B3n-de-pacientes-con-enfermedades-infectocontagiosas)
 
 ### Planificación:
+
+_Nótese que la planificación que aparece aquí es la planificación inicial. Los cambios realizados a posteriori quedarán reflejados en sus propias entradas en la wiki_
 
 Para la realización de este proyecto hemos decidido utilizar el sistema monolítico con conexión a una base de datos, y nuestra línea base de la arquitectura la constituyen los CDU 1 y 3. Esto viene explicado en la priorización de los CDU.
 
@@ -45,6 +36,8 @@ Supuestos:
 * Vamos a realizar un CDU por iteración.
 * No se consideran festivos.
 * Todas las tareas se pueden realizar en paralelo entre varias personas, y además varias tareas se pueden solapar en el tiempo.
+
+_Nota: El CDU 6 que aparece aquí ha sido eliminado en cambios que se hicieron a posteriori a la planificación, pasando el CDU 7 a ser el 6 y el CDU 8 al 7._
 
 ![Tabla de esfuerzos inicial](https://user-images.githubusercontent.com/91192166/143679723-bcc35f84-e12d-49b7-9fed-d20b22715301.png)
 
