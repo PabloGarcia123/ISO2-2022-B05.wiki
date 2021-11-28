@@ -3,6 +3,8 @@
 
 # Priorización casos de Uso:
 
+_Nótese que a efectos prácticos solo el CDU 1 tendría prioridad alta y el resto tendrían un nivel de prioridad menos que el que se muestra_
+
 ## Prioridad Alta:
 * CDU 1
 * CDU 3
