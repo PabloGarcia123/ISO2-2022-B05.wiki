@@ -30,6 +30,6 @@ Cada uno de los CDU equivale a una iteración, más una iteración cero de inici
 * Iteración 2 --> CDU3
 * Iteración 3 --> CDU4
 * Iteración 4 --> CDU5
-* Iteración 5 --> CDU7
+* Iteración 5 --> CDU6
 * Iteración 6 --> CDU2
-* Iteración 7 --> CDU8
+* Iteración 7 --> CDU7
