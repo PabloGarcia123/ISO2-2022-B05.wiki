@@ -61,8 +61,6 @@ Horas empleadas en el proyecto: 361
 
 Fecha de inicio del proyecto: Sábado, 20 de noviembre de 2021
 
-Fecha de finalización: 
-
 ## Gestión de la configuración
 ### Plan de gestión de la configuración
 Nuestro plan de la gestión de la configuración consiste en describir las actividades de gestión 
