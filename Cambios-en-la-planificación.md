@@ -12,7 +12,7 @@ Al haber eliminado el CDU 6 se ha eliminado su iteración, la iteración 5, por 
 
 Los que antes trabajan en la antigua iteración 5 se han repartido entre el resto de iteraciones.
 
-![Reparto 2](https://user-images.githubusercontent.com/91192166/143682697-f41f88e2-f2bc-4e16-8634-fb4ffcde4149.png)
+![Arreglo planificación](https://user-images.githubusercontent.com/91192166/144673572-3613b957-80bf-4163-bf77-2ebb8e6d2601.png)
 
 Coste total del proyecto: 11130€
 
