@@ -137,7 +137,7 @@ Cuando se haya finalizado la iteración 6 se desplegará el software generado en
 de los clientes, es decir, una vez acabado el Caso de Uso 5, y en ese momento se generará 
 la reléase entregable. Hemos estimado estas versiones para cada iteración:
 - Clase ActualizarBaseDeDatos → 0.4.3 (30/11)
-- Clase CrearCampañasInformativas → 0.2.6 (30/11) 
+- Clase CrearCampañasInformativas → 0.2.2 (30/11) 
 Producto mínimo viable (30/11)
 - Clase RegistrarEstadoSaludPersonas → 0.3.6 (14/12)
 - Clase AvisarEstadoEnfermosCuarentena→ 0.4.3 (14/12)
