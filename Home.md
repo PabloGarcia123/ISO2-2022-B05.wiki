@@ -27,7 +27,9 @@ Más sobre los casos de uso -> [Diagrama CDU, Priorización e Iteraciones](https
 
 _Nótese que la planificación que aparece aquí es la planificación inicial. Los cambios realizados a posteriori quedarán reflejados [aquí](https://github.com/PabloGarcia123/ISO2-2022-B05/wiki/Cambios-en-la-planificaci%C3%B3n)_
 
-Para la realización de este proyecto hemos decidido utilizar el sistema monolítico con conexión a una base de datos, y nuestra línea base de la arquitectura la constituyen los CDU 1 y 3. Esto viene explicado en la priorización de los CDU.
+Para la realización de este proyecto hemos decidido utilizar el sistema monolítico con conexión a una base de datos. Esto ha sido debido a que el SESCAM quiere primero experimentar el funcionamiento de la aplicación en un centro y ver el rendimiento que le saca el personal a la misma, y si les convence nos pedirán que la desarrollemos con una arquitectura cliente-servidor para usarla a nivel nacional. 
+
+Nuestra línea base de la arquitectura la constituyen los CDU 1 y 3. Esto viene explicado en la [priorización de los CDU](https://github.com/PabloGarcia123/ISO2-2022-B05/wiki/Casos-de-uso-del-proyecto-:-Gesti%C3%B3n-de-pacientes-con-enfermedades-infectocontagiosas#prioridad-alta).
 
 Supuestos:
 * Nuestras jornadas serían de 4 horas, y cada semana tiene 4 días, dando lugar a 16 horas semanales.
@@ -49,7 +51,7 @@ _Nota: En la fase de Inicio incluimos la instalación de Maven y Git en Eclipse_
 
 ![Reparto 1](https://user-images.githubusercontent.com/91192166/143681992-9bd5b441-9908-4b9a-a1c2-d7aa2d91dac7.png)
 
-Comentar unos detalles adicionales como que solo realizaremos commits al acabar una iteración y que el progreso de las iteraciones irá quedando reflejado en sus respectivos issues.
+Comentar unos detalles adicionales como que solo realizaremos commits al acabar una iteración (los encargados de realizar los commit pueden ser cualquier persona que esté encargada de realizar esa iteración) y que el progreso de las iteraciones irá quedando reflejado en sus respectivos issues.
 
 Nuestro sueldo es de 30€/hora por persona, y nuestra jornada laboral es de 4 horas al día durante 4 días a la semana (Martes, Miércoles, Viernes y Sábado). En total da un resultado de 313 horas y 12390€ de presupuesto, ampliable a 14000€ en caso de algún fallo de planificación.
 
