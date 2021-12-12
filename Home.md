@@ -149,8 +149,8 @@ importantes
 ### Gestión de liberaciones / entregas
 Cuando se haya finalizado la iteración 7 se desplegará el software generado en la máquina del cliente, y en ese momento se generará la reléase entregable. Hemos estimado estas versiones para cada iteración:
 - Iter1 → 0.4.3 (30/11)
-- Iter2 → 0.2.6 (30/11) 
-_- Producto mínimo viable (30/11)_
+- Iter2 → 0.2.6 (30/11)
+- _Producto mínimo viable (30/11)_
 - Iter3 → 0.3.4 (08/12)
 - Iter4 → 0.2.2 (08/12)
 - Iter5 → 0.2.3 (08/12)
