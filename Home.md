@@ -4,7 +4,27 @@ Enunciado : [Gestión de pacientes con enfermedades infectocontagiosas](https://
 
 ## PUD:
 ### Especificación de requisitos y CDU
-Tras un largo debate, el equipo ha acordado los siguientes Requisitos de Usuario:
+Estos son los requisitos funcionales encontrados por el equipo:
+* **REQ1** (Poder actualizar BBDD)
+* **REQ2** (Generar campañas preventivas)
+* **REQ3** (Hacer inventario de las campañas realizadas)
+* **REQ4** (Hacer catalogación de las campañas realizadas)
+* **REQ5** (Registrar estados de salud de las personas)
+* **REQ6** (Alertar allegados de enfermos o en cuarentena)
+* **REQ7** (Registrar las previsiones de aprovisionamiento)
+* **REQ8** (Acceder a la información personal de la ciudadanía)
+* **REQ9** (Realización de estadísticas)
+
+Aquí listamos la correspondencia de los requisitos con los CDU:
+* CDU1 --> REQ1
+* CDU2 --> REQ2, REQ3, REQ4
+* CDU3 --> REQ5
+* CDU4 --> REQ6
+* CDU5 --> REQ8
+* CDU6 --> REQ7
+* CDU7 --> REQ9
+
+Aquí hacemos una descripción de los CDU:
 
   - **CDU1** (Actualizar Base de Datos):  Es importante mantener no sólo la lista de enfermedades sino también los posibles síntomas que se pueden padecer, la temporalidad de las enfermedades, las posibles medicinas aprobadas por los Organismos Sanitarios a nivel regional y nacional, la posibilidad de confinamientos, y dado el caso, las posibles vacunas y campañas de vacunación a personas con distintos niveles de vulnerabilidad.
 
