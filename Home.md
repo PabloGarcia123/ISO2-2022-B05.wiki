@@ -134,16 +134,9 @@ branching de la siguiente manera:
 entorno de producción.
 *  7 ramas feature (1 para cada iteración): Las nuevas características funcionales la 
 vamos a desarrollar en ramas paralelas. Cuando completamos el desarrollo de la 
-nueva característica se mezcla con la rama principal “develop” para liberarla en la 
-siguiente nueva versión. Crearemos 5 ramas, 1 por cada iteración que tenemos en 
+nueva característica se mezcla con la rama principal “master” para liberarla en la 
+siguiente nueva versión. Crearemos 7 ramas, 1 por cada iteración que tenemos en 
 nuestro proyecto.
-*  Rama develop: en ella corregiremos los errores detectados en producción que no son 
-urgentes. Estos defectos se liberan en la siguiente versión.
-*  Rama release: Se realizan pruebas sobre la versión en preproducción y se corrigen 
-los defectos detectados. Estos defectos ya corregidos se mezclan en la rama de 
-desarrollo.
-*  Rama hotfix: en esta rama solucionaremos los defectos más graves encontrados en 
-la producción.
 
 ### Proceso de construcción del sistema 
 Necesitamos crear un sistema ejecutable y completo, al compilar y vincular los 
@@ -154,32 +147,29 @@ y también utilizaremos la herramienta Visual Paradigm, para los diagramas más
 importantes
 
 ### Gestión de liberaciones / entregas
-Es una versión de un sistema software que se distribuye a los clientes.
-Cuando se haya finalizado la iteración 6 se desplegará el software generado en las máquinas 
-de los clientes, es decir, una vez acabado el Caso de Uso 5, y en ese momento se generará 
-la reléase entregable. Hemos estimado estas versiones para cada iteración:
-- Clase ActualizarBaseDeDatos → 0.4.3 (30/11)
-- Clase CrearCampañasInformativas → 0.2.2 (30/11) 
-Producto mínimo viable (30/11)
-- Clase RegistrarEstadoSaludPersonas → 0.3.6 (14/12)
-- Clase AvisarEstadoEnfermosCuarentena→ 0.4.3 (14/12)
-- Clase AccederInformacionCiudadania → 0.3.4 (11/12)
-- Clase RegistrarPrevisiones → 0.3.4 (21/12)
-- Clase RealizacionEstadisticas → 0.3.2 (21/12)
+Cuando se haya finalizado la iteración 7 se desplegará el software generado en la máquina del cliente, y en ese momento se generará la reléase entregable. Hemos estimado estas versiones para cada iteración:
+- Iter1 → 0.4.3 (30/11)
+- Iter2 → 0.2.6 (30/11) 
+_- Producto mínimo viable (30/11)_
+- Iter3 → 0.3.4 (08/12)
+- Iter4 → 0.2.2 (08/12)
+- Iter5 → 0.2.3 (08/12)
+- Iter6 → 0.4.3 (17/12)
+- Iter7 → 0.7.5 (17/12)
 
 **Producto mínimo viable** (30/11): El producto mínimo viable será una versión del producto 
 con las características mínimas pero suficientes que permite determinar si se satisfacen los 
 requisitos más importante de los clientes, por eso, consistirá en la línea base de la 
 arquitectura, y, por lo tanto, su fecha será después de terminar la fase de elaboración.
 
-**Release alpha** → 0.1 (14/12): Es la primera versión completa del programa, la cual es enviada 
+**Release alpha** → 0.1 (17/12): Es la primera versión completa del programa, la cual es enviada 
 a los verificadores para probarla. El producto aún es inestable, por lo que no está disponible 
 para los clientes.
 
-**Release beta** → 0.2 (21/12): Es la primera versión completa del programa, que es posible que 
+**Release beta** → 0.2 (20/12): Es la primera versión completa del programa, que es posible que 
 sea inestable pero útil para que sea considerada como una versión preliminar. Todas las 
 características del código están completas y los errores encontrados durante el lanzamiento 
 Alfa han sido corregidos.
 
-**Release final** (primera build del proyecto) → 1.0 (07/01): Ya el producto preparado para 
+**Release final** → 1.0 (27/12): Ya el producto preparado para 
 publicarse como versión definitiva y comercializable.
