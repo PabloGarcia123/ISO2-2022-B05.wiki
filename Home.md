@@ -166,7 +166,7 @@ arquitectura, y, por lo tanto, su fecha será después de terminar la fase de el
 a los verificadores para probarla. El producto aún es inestable, por lo que no está disponible 
 para los clientes.
 
-**Release beta** → 0.2 (20/12): Es la primera versión completa del programa, que es posible que 
+**Release beta** → 0.2 (20/12): Es la segunda versión completa del programa, que es posible que 
 sea inestable pero útil para que sea considerada como una versión preliminar. Todas las 
 características del código están completas y los errores encontrados durante el lanzamiento 
 Alfa han sido corregidos.
