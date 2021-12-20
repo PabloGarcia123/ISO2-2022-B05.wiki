@@ -1,5 +1,5 @@
 # Grupo
-
+Como ya nos hemos explayado bastante en las individuales, simplemente decir que se ha sufrido mucho, estaría bien haber sufrido menos (porque Netflix ya nos ha hecho sufrir bastante también), pero al menos ese sufrimiento creemos que se verá recompensado. Pensamos que de nota nos merecemos un 7'62. E Ismael, ojalá hubiera más profesores tan implicados como tú <3.
 # Individuales
 ## Cristian
 A pesar de empezar un poco tarde por tener problemas para enlazar eclipse con maven, hemos trabajado muy bien acorde a la planificación aunque hayamos tenido que cambiarla en dos ocasiones pero al final todo ha salido en hora y bien gracias al trabajo de todos. Como equipo hemos trabajado muy bien, siempre hablando los problemas en las reuniones semanales. La nota esperada por las practicas para mi es un 7 ya que el trabajo final no es perfecto. La asignatura me ha hecho ver como trabajan las empresas desde dentro (entornos de trabajo, planificación...) y considero de las importantes de este curso (mejor que hacer un Netflix en 2 semanas de aprendizaje...)
