@@ -130,13 +130,20 @@ Como hemos comentado anteriormente, el objetivo que tratamos de alcanzar con el 
 es evitar que nuestro trabajo entre en conflicto por colisiones. De esta manera podemos 
 independizar las líneas de trabajo y luego fusionarlas. Nosotros hemos organizado el 
 branching de la siguiente manera:
-*  Rama master: en ella siempre se encontrará el código listo para desplegar en el 
+- Rama master: en ella siempre se encontrará el código listo para desplegar en el 
 entorno de producción.
-*  7 ramas feature (1 para cada iteración): Las nuevas características funcionales la 
+- 7 ramas feature (1 para cada iteración): Las nuevas características funcionales la 
 vamos a desarrollar en ramas paralelas. Cuando completamos el desarrollo de la 
 nueva característica se mezcla con la rama principal “master” para liberarla en la 
 siguiente nueva versión. Crearemos 7 ramas, 1 por cada iteración que tenemos en 
-nuestro proyecto.
+nuestro proyecto:
+   - [Iteración 1](https://github.com/PabloGarcia123/ISO2-2022-B05/tree/Iteracion1)
+   - [Iteración 2](https://github.com/PabloGarcia123/ISO2-2022-B05/tree/Iteracion2)
+   - [Iteración 3](https://github.com/PabloGarcia123/ISO2-2022-B05/tree/Iteracion3)
+   - [Iteración 4](https://github.com/PabloGarcia123/ISO2-2022-B05/tree/Iteracion4)
+   - [Iteración 5](https://github.com/PabloGarcia123/ISO2-2022-B05/tree/Iteracion5)
+   - [Iteración 6](https://github.com/PabloGarcia123/ISO2-2022-B05/tree/Iteracion6)
+   - [Iteración 7](https://github.com/PabloGarcia123/ISO2-2022-B05/tree/Iteracion7)
 
 ### Proceso de construcción del sistema 
 Necesitamos crear un sistema ejecutable y completo, al compilar y vincular los 
