@@ -1,4 +1,4 @@
-# ACTA REUNIÓN (12/12/2021)
+# ACTA REUNIÓN (20/12/2021)
 
 Asistentes: ErnestoDemostenes.Molina@alu.uclm.es, Mario.Puebla1@alu.uclm.es, Cristian.Ballesteros@alu.uclm.es, Gregorio.Barchino@alu.uclm.es, Noel.Fernandez@alu.uclm.es, Pablo.Garcia52@alu.uclm.es
 
