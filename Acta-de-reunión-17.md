@@ -9,7 +9,7 @@ Asistentes: ErnestoDemostenes.Molina@alu.uclm.es, Mario.Puebla1@alu.uclm.es, Cri
 
 ## Problemas previos a la reunión
 
-Gregorio no ha podido estar presente. A parte de esto, no ha habido ningún problema que reportar antes de la reunión.
+Gregorio no ha podido estar presente. A parte de esto, no ha habido otro problema que reportar antes de la reunión.
 
 ## Resumen de la reunión
 
