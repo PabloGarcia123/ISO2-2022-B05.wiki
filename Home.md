@@ -188,6 +188,6 @@ publicarse como versión definitiva y comercializable.
 * **Recuperabilidad**: Al estar manejando grandes cantidades de información es importante que esa información no se pierda, sobre todo al ser tan importante como lo es si una persona está contagiada de covid o no. Para implementar esto tendríamos la información de la BBDD replicada en otras cuantas, para en caso de que caiga una el sistema pueda seguir funcionando con normalidad.
 
 ## Testing
-* Ejercicio 1 --> url repositorio
+* Ejercicio 1 --> https://github.com/PabloGarcia123/ISO2-2021-Testing-P1.git
 * Ejercicio 2 --> url repositorio
 * Ejercicio 3 --> url repositorio
