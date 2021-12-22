@@ -190,4 +190,4 @@ publicarse como versión definitiva y comercializable.
 ## Testing
 * [Ejercicio 1](https://github.com/PabloGarcia123/ISO2-2021-Testing-P1.git)
 * [Ejercicio 2](https://github.com/barchi24/Testing-Ejercicio2)
-* Ejercicio 3 --> url repositorio
+* [Ejercicio 3](https://github.com/CristianBalles6/Ejercicio3_B05_ISO2022) 
